@@ -1,34 +1,39 @@
 # Python3 program to show the
 # working of upper() function
-text = 'geeKs For geEkS'
+String = 'geeKs For geEkS'
 
 # upper() function to convert
 # string to upper case
-print("\nConverted String:")
-print(text.upper())
+print("\nUpper String:")
+print(String.upper())
+
+# upper() function to convert
+# string to upper case
+print("\nCapitalized String:")
+print(String.capitalize())
 
 # lower() function to convert
 # string to lower case
-print("\nConverted String:")
-print(text.lower())
+print("\nLower String:")
+print(String.lower())
 
 # converts the first character to 
 # upper case and rest to lower case 
-print("\nConverted String:")
-print(text.title())
+print("\nTitle String:")
+print(String.title())
 
 # swaps the case of all characters in the string
 # upper case character to lowercase and viceversa
-print("\nConverted String:")
-print(text.swapcase())
+print("\nSwapcase String:")
+print(String.swapcase())
 
 # convert the first character of a string to uppercase
-print("\nConverted String:")
-print(text.capitalize())
+print("\nCapitalized String:")
+print(String.capitalize())
 
 # original string never changes
 print("\nOriginal String")
-print(text)
+print(String)
 
 
 st = "WsCubeTech"  #
@@ -42,7 +47,7 @@ print(st[-3::-1])  #eTebuCsW
 print(st[2:5:])    #Cub
 
 
-st = "WsCubeTech"
+st = "WsCubehgjTech"
 n = len(st)
 print(n)
 
@@ -54,3 +59,17 @@ print(rev_st)
 
 for i in "WsCubeTech":
     print(i)
+
+
+
+
+print("\nCenter String:")
+print(String.center(30, "."))
+
+a = '31.12.2020'
+print("\nSplit String:")
+print(a.split('.'))
+
+var = 'geeks for geeks'
+print("\nreplace String:")
+print(var.replace("geeks", "Geeks"))
